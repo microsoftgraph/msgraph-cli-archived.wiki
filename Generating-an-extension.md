@@ -1,6 +1,6 @@
 ## Overview
 
-![extension generation](https://github.com/microsoftgraph/msgraph-cli/blob/main/docs/images/msgraph-cli.jpg)
+![extension generation](https://github.com/microsoftgraph/msgraph-cli/blob/main/docs/images/generation.jpg)
 
 ## Prerequisites
 * [autorest](https://github.com/Azure/autorest)
