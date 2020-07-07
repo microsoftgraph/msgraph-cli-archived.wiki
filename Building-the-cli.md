@@ -25,9 +25,10 @@ Note: The above can be done on a Windows 10 VM.
 
 Building
 --------
+1. cd into `src/msgraph-cli-core`, `src/msgraph-cli` and `src/msgraph-core` and run `python setup.py sdist bdist_wheel`
 
-1. Set the `CLI_VERSION` environment variable.
+2. Set the `CLI_VERSION` environment variable.
 
-2. Run `build_scripts\windows\scripts\build.cmd`.
+3. Run `build_scripts\windows\scripts\build.cmd`.
 
-3. The unsigned MSI will be in the `.\out` folder.
+4. The unsigned MSI will be in the `.\out` folder.
