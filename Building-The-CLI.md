@@ -7,7 +7,7 @@ Prerequisites
 -------------
 1. You are required to have Python 3 installed as the default version of Python.
 
-1. You need virtualenv setup. https://pypi.org/project/virtualenv/. Run `pip3 install virtualenv`.
+1. You need virtualenv setup. https://pypi.org/project/virtualenv/. Run `pip3 install virtualenv` to install the tool. Next run `virtual venv` to create the environment.
 
 1. Turn on the '.NET Framework 3.5' Windows Feature (required for WIX Toolset).
 
