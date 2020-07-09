@@ -9,7 +9,7 @@ Prerequisites
 1. Turn on the '.NET Framework 3.5' Windows Feature (required for WIX Toolset).
 
 2. Install 'WIX Toolset build tools' if not already installed. (e.g. WiX v3.10.3)
-    http://wixtoolset.org/releases/
+    http://wixtoolset.org/releases/. This is optional as the build scripts download the toolset.
 
 3. Get Git for Windows (it has several tools used for the build).
     - https://github.com/git-for-windows/git/releases/download/v2.12.2.windows.1/Git-2.12.2-32-bit.exe
