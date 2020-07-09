@@ -21,6 +21,8 @@ Prerequisites
 5. Clone the repository.
     - git clone https://github.com/microsoftgraph/msgraph-cli
 
+6. Install autorest-beta with npm `npm install -g @autorest/autorest`.
+
 Note: The above can be done on a Windows 10 VM.
 
 Building
@@ -29,7 +31,9 @@ Building
 
 1. cd into `src/msgraph-cli-core`, `src/msgraph-cli` and `src/msgraph-core` and run `python setup.py sdist bdist_wheel`
 
-2. Set the `CLI_VERSION` environment variable.
+2. Generate and build the CLI extensions for Microsoft Graph. First run `python generate_extensions.py` from the repo root. This will generate the CLI extension using autorest-beta. Now we need to build the extensions. Run `python build_extensions.py`. This will results in a distributable wheel file.
+
+2. Set the `CLI_VERSION` environment variable. For example, `$env:CLI_VERSION = '0.1.0'` if using PowerShell.
 
 3. Run `build_scripts\windows\scripts\build.cmd`.
 
