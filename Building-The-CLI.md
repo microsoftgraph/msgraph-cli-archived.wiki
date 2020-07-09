@@ -5,6 +5,9 @@ This document provides instructions on creating the MSI.
 
 Prerequisites
 -------------
+
+See setting up your build environment for more prerequisites.
+
 1. You are required to have Python 3 installed as the default version of Python.
 
 1. You need virtualenv setup. https://pypi.org/project/virtualenv/. Run `pip3 install virtualenv` to install the tool. Next run `virtual venv` to create the environment.
