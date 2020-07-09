@@ -2,6 +2,7 @@
 * [Python](https://www.python.org/downloads/)
 * [Pip](https://pypi.org/project/pip/)
 * [Virtualenv](https://pypi.org/project/virtualenv/)
+* Curl
 
 ## Setting up
 1. Clone this Github repository `https://github.com/microsoftgraph/msgraph-cli.git`
