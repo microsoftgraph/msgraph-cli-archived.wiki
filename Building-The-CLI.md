@@ -5,6 +5,7 @@ This document provides instructions on creating the MSI.
 
 Prerequisites
 -------------
+1. You are required to have Python 3 installed as the default version of Python.
 
 1. Turn on the '.NET Framework 3.5' Windows Feature (required for WIX Toolset).
 
