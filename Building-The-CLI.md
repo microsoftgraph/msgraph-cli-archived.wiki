@@ -25,6 +25,8 @@ Note: The above can be done on a Windows 10 VM.
 
 Building
 --------
+1. Setup your virtual environment. Go to `./venv/scripts` and run `activate.bat`.
+
 1. cd into `src/msgraph-cli-core`, `src/msgraph-cli` and `src/msgraph-core` and run `python setup.py sdist bdist_wheel`
 
 2. Set the `CLI_VERSION` environment variable.
