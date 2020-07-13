@@ -25,6 +25,7 @@ See setting up your build environment for more prerequisites.
 7. Install 'Microsoft Build Tools 2015'.
     https://www.microsoft.com/download/details.aspx?id=48159
 
+8. `chocolatey install curl` & `chocolatey install unzip`
 8. Clone the repository.
     - git clone https://github.com/microsoftgraph/msgraph-cli
 
@@ -32,7 +33,7 @@ Note: The above can be done on a Windows 10 VM.
 
 Building
 --------
-1. Create your virtual environment with `virtualenv venv`  and cd to `./venv/scripts` and run `activate.bat`.
+1. Create your virtual environment with `virtualenv venv`  and cd to `./venv/scripts` and run `./activate.bat`.
 
 2. cd into `src/msgraph-cli-core`, `src/msgraph-cli` and `src/msgraph-core` and run `python setup.py sdist bdist_wheel`
 
