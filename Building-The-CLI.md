@@ -26,7 +26,8 @@ See setting up your build environment for more prerequisites.
     https://www.microsoft.com/download/details.aspx?id=48159
 
 8. `chocolatey install curl` & `chocolatey install unzip`
-8. Clone the repository.
+
+9. Clone the repository.
     - git clone https://github.com/microsoftgraph/msgraph-cli
 
 Note: The above can be done on a Windows 10 VM.
@@ -39,7 +40,7 @@ Building
 
 3. Generate and build the CLI extensions for Microsoft Graph. First run `python generate_extensions.py` from the repo root. This will generate the CLI extension using autorest-beta. Now we need to build the extensions. Run `python build_extensions.py`. This will results in a distributable wheel file.
 
-4. Set the `CLI_VERSION` environment variable. For example, `$env:CLI_VERSION = '0.1.0'` if using PowerShell.
+4. Set the `CLI_VERSION` environment variable. For example, `$env:CLI_VERSION = '0.1.0'` if using PowerShell and `set CLI_VERSION=0.1.0` if using CMD.
 
 5. Run `build_scripts\windows\scripts\build.cmd`.
 
