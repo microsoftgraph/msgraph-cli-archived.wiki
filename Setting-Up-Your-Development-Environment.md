@@ -7,6 +7,6 @@
 ## Setting up
 1. Clone this Github repository `https://github.com/microsoftgraph/msgraph-cli.git`
 2. `cd` into the cloned repo and and run `pipenv shell` to activate a virtual environment
-3. Install dependencies with `pipenv install --skip-lock`
+3. Install dependencies with `pipenv install`
 4. `cd` into `build_scripts/` and run `python install_extensions.py`
 5. Use the CLI by running `./mg -h`
