@@ -10,4 +10,9 @@
 3. Install dependencies with `pipenv install`
 4. `cd` into `build_scripts/` and run `python install_extensions.py`
 5. Use the CLI by running `./mg -h`
-6. Generated extensions will have long file paths. You'll need to enable long file paths for Git on Windows with `git config --system core.longpaths true`.
+6. Generated extensions will have long file paths. You'll need to enable long file paths for Git on Windows with `git config --system core.longpaths true`. You may also need to enable long file paths with the following registry change:
+
+```
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
+DWORD LongPathsEnabled = 1
+```
