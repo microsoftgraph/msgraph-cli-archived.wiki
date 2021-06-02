@@ -28,6 +28,8 @@ The Microsoft Graph CLI is currently available on Windows. You can run the CLI i
 * Reports 
 * Schema extensions 
 * Security  
+* ServicePrincipals 
+* SubscribedSkus 
 * Users 
 * User actions and functions 
 
@@ -83,9 +85,7 @@ This list contains the high-level Microsoft Graph features not yet available in 
 * roleManagement 
 * scopedRoleMemberships 
 * search 
-* servicePrincipals 
 * shares 
-* subscribedSkus 
 * subscriptions 
 * teamsTemplates 
 * teamwork 
