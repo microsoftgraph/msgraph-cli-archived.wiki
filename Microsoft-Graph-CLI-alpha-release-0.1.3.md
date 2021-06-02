@@ -22,9 +22,7 @@ The Microsoft Graph CLI is currently available on Windows. You can run the CLI i
 * Planner 
 * Reports 
 * Schema extensions 
-* Security 
-* Sites 
-* Teams 
+* Security  
 * Users 
 * User actions and functions 
 
