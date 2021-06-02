@@ -9,7 +9,9 @@ The Microsoft Graph CLI is currently available on Windows. You can run the CLI i
 * Change notifications 
 * Cloud communications 
 * Cross device experiences 
+* device App Management
 * Device management 
+* Devices
 * Directory objects 
 * Education 
 * Files 
@@ -54,9 +56,6 @@ This list contains the high-level Microsoft Graph features not yet available in 
 * contacts 
 * contracts 
 * dataPolicyOperations 
-* deviceAppManagement 
-* deviceManagement 
-* devices 
 * directory 
 * directoryRoles 
 * directoryRoleTemplates 
