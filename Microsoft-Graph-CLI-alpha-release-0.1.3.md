@@ -61,18 +61,12 @@ This list contains the high-level Microsoft Graph features not yet available in 
 * contacts 
 * contracts 
 * dataPolicyOperations 
-* directory 
-* directoryRoleTemplates 
-* domainDnsRecords 
 * drive 
 * drives 
 * groupLifecyclePolicies 
 * groups 
 * groupSettings 
 * groupSettingTemplates 
-* identity 
-* identityGovernance 
-* identityProviders 
 * informationProtection 
 * invitations 
 * localizations 
@@ -80,7 +74,6 @@ This list contains the high-level Microsoft Graph features not yet available in 
 * oauth2PermissionGrants 
 * permissionGrants 
 * places 
-* policies 
 * print 
 * roleManagement 
 * scopedRoleMemberships 
