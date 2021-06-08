@@ -4,7 +4,7 @@ This is the initial release of the Microsoft Graph CLI. We are looking for feedb
 
 The Microsoft Graph CLI is currently available on Windows. You can run the CLI in the context of a user on a Windows system that has a browser which is required for interactive login. This version of the CLI only supports the v1.0 endpoint. The following high-level Microsoft Graph features are partially available in this release: 
 
-* Applications 
+* Applications
 * Calendar 
 * Change notifications 
 * Cloud communications 
@@ -51,37 +51,21 @@ This list contains the high-level Microsoft Graph features not yet available in 
 * agreements 
 * appCatalogs 
 * applicationTemplates 
-* auditLogs 
 * authenticationMethodConfigurations 
 * authenticationMethodsPolicy 
 * branding 
 * certificateBasedAuthConfiguration 
-* chats 
 * communications 
-* contacts 
-* contracts 
-* dataPolicyOperations 
-* drive 
-* drives 
 * groupLifecyclePolicies 
 * groups 
 * groupSettings 
 * groupSettingTemplates 
-* informationProtection 
-* invitations 
 * localizations 
 * me 
-* oauth2PermissionGrants 
-* permissionGrants 
-* places 
 * print 
 * roleManagement 
 * scopedRoleMemberships 
 * search 
-* shares 
-* subscriptions 
-* teamsTemplates 
-* teamwork 
 * workbooks 
 
 The following is a non-exhaustive list of features that are not available: 
