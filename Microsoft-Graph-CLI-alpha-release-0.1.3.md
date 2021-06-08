@@ -83,6 +83,6 @@ The following is a non-exhaustive list of features that are not available:
 
 # How to provide feedback 
 
-We’d like to learn from you about what your expectations are for a Microsoft Graph CLI. Tell us about which scenarios you’d like to have supported in this CLI and how you’d intend to use the CLI. We’re especially interested in why you’d use the CLI instead of the PowerShell SDK. Take some time to fill our [feedback form] (https://forms.office.com/r/DrBdEYFEun)!
+We’d like to learn from you about what your expectations are for a Microsoft Graph CLI. Tell us about which scenarios you’d like to have supported in this CLI and how you’d intend to use the CLI. We’re especially interested in why you’d use the CLI instead of the PowerShell SDK. Take some time to fill our [feedback form](https://forms.office.com/r/DrBdEYFEun)!
 
 You can report any bugs or submit feature requests [here](https://github.com/microsoftgraph/msgraph-cli/issues/new/choose)
