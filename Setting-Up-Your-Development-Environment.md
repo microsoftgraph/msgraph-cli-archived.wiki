@@ -16,3 +16,11 @@
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
 DWORD LongPathsEnabled = 1
 ```
+
+7. If you're on Windows, you might need to install the `pypiwin32` package. If you don't have it available, you might get an error like below:
+```
+...\lib\site-packages\portalocker\portalocker.py", line 8, in <module>
+    import win32con
+ModuleNotFoundError: No module named 'win32con'
+```
+Run `pip install pypiwin32`
