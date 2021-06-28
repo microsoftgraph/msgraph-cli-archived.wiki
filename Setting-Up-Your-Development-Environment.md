@@ -2,6 +2,7 @@
 * [Python](https://www.python.org/downloads/)
 * [Pip](https://pypi.org/project/pip/)
 * [Pipenv](https://pypi.org/project/pipenv/)
+* [autorest](https://github.com/Azure/autorest)
 
 
 ## Setting up
