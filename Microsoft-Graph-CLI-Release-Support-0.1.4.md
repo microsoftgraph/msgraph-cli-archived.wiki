@@ -76,7 +76,7 @@ The following is a non-exhaustive list of features that are not available:
 * Delta query 
 * Using your own application identifier. 
 * Paging through results collections.  
-* Use on Mac or Linux.  
+* Use on Mac.  
 * Unattended use via application permissions. 
 * Delegate permission through device code flow and other OAuth authorization flows 
 * Ad-hoc requests 
